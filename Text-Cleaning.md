@@ -14,3 +14,14 @@ print(takin.delete_escape_character(en_text, lang="en", add_punc=True))
 >>> Today is sundaywe are happywe are fun.
 >>> Today is sunday. we are happy. we are fun.
 ```
+
+# delete_extra_whitespace
+```python
+zh_text = "我 们  都非   常快 乐   。 "
+en_text = "Takin  ,    is very   useful  .    "
+print(takin.delete_extra_whitespace(zh_text, lang="zh"))
+print(takin.delete_extra_whitespace(en_text, lang="en"))
+
+>>> 我们都非常快乐。
+>>> Takin, is very useful.
+```
