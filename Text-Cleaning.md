@@ -49,3 +49,11 @@ print(takin.delete_chinese(text))
 
 >>> This is another victory!
 ```
+
+# delete_bracket
+```python
+text = "机器阅读理解（MRC），【旨在】教机器理解人类语言(language){热爱学习}[hah]<hahgag>"
+print(takin.delete_bracket(text))
+
+>>> 机器阅读理解，教机器理解人类语言
+```
