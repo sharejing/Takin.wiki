@@ -65,3 +65,11 @@ print(takin.delete_series_number(text))
 
 >>> 努力工作； 用心学习 用心学习；锻炼身体；热爱家庭快乐；学习, 集中学习 高度集中
 ```
+
+# delete_repeated_punc
+```python
+text = "what's up????????????????...。。《《《"
+print(takin.delete_repeated_punc(text))
+
+>>> what's up?.。《
+```
