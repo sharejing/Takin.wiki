@@ -25,3 +25,27 @@ print(takin.delete_extra_whitespace(en_text, lang="en"))
 >>> 我们都非常快乐。
 >>> Takin, is very useful.
 ```
+
+# delete_digit
+```python
+text = "980.152%的人都没有来，1/120的孩子失去了饮水，20.34块蛋糕，100个人，97%的老人"
+print(takin.delete_digit(text))
+
+>>> 的人都没有来，的孩子失去了饮水，块蛋糕，个人，的老人
+```
+
+# delete_letter
+```python
+text = "今天的MoonCake真的非常nice啊！"
+print(takin.delete_letter(text))
+
+>>> 今天的真的非常啊！
+```
+
+# delete_chinese
+```python
+text = "This is another 胜利victory!"
+print(takin.delete_chinese(text))
+
+>>> This is another victory!
+```
