@@ -57,3 +57,11 @@ print(takin.delete_bracket(text))
 
 >>> 机器阅读理解，教机器理解人类语言
 ```
+
+# delete_series_number
+```python
+text = "1.努力工作；2. 用心学习 (2).用心学习；(3)锻炼身体；4).热爱家庭快乐；6)学习, 7)、（一）、集中学习 （十五）高度集中 （一百二十三）"
+print(takin.delete_series_number(text))
+
+>>> 努力工作； 用心学习 用心学习；锻炼身体；热爱家庭快乐；学习, 集中学习 高度集中
+```
