@@ -34,6 +34,17 @@ print(takin.delete_digit(text))
 >>> 的人都没有来，的孩子失去了饮水，块蛋糕，个人，的老人
 ```
 
+# delete_punctuation
+```python
+text1 = "Long;:,.\"??!''·！？；，。：“”、‘’《》[╔ˊ〉〈–η●®·•-~#/*&$|★▶><\^@+[=]()（）{%_}?…]"
+text2 = "this day is a friday. We are 3.123, 90%....   3. 中国, 3/2=5, 我峨%嵋你+"
+print(takin.delete_punctuation(text1))
+print(takin.delete_punctuation(text2))
+
+>>> Long
+>>> this day is a friday We are 3.123 90%   3. 中国 3/2=5 我峨嵋你
+```
+
 # delete_letter
 ```python
 text = "今天的MoonCake真的非常nice啊！"
